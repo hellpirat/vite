@@ -923,9 +923,9 @@ function setupEslint(root: string, isTs: boolean) {
   // renovate: datasource=npm depName=eslint-plugin-react-refresh
   const eslintPluginReactRefreshVersion = '0.5.8'
   // renovate: datasource=npm depName=globals
-  const globalsVersion = '17.15.0'
+  const globalsVersion = '17.15.1'
   // renovate: datasource=npm depName=typescript-eslint
-  const typescriptEslintVersion = '8.76.0'
+  const typescriptEslintVersion = '8.77.0'
 
   const eslintConfigForTS = /* js */ `import js from '@eslint/js'
 import globals from 'globals'
